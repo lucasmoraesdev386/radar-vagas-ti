@@ -1,24 +1,24 @@
 # Relatório do Radar (todos os estados)
 
-Gerado em 2026-12-06T17:44:55Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-06T17:44:54Z.
+Gerado em 2026-12-07T22:41:18Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-07T22:41:18Z.
 
-- Vagas coletadas: **129** de **85** empresas
-- Vagas com descrição (base das análises de tecnologia): **129**
+- Vagas coletadas: **133** de **86** empresas
+- Vagas com descrição (base das análises de tecnologia): **133**
 
 ## Vagas por nível
 
 | grupo | vagas | pct |
 |---|---|---|
-| junior | 78 | 60.5 |
-| estagio | 51 | 39.5 |
+| junior | 81 | 60.9 |
+| estagio | 52 | 39.1 |
 
 ## Vagas por modalidade
 
 | grupo | vagas | pct |
 |---|---|---|
-| presencial | 85 | 65.9 |
-| hibrido | 33 | 25.6 |
-| remoto | 11 | 8.5 |
+| presencial | 89 | 66.9 |
+| hibrido | 33 | 24.8 |
+| remoto | 11 | 8.3 |
 
 ## Tecnologias mais citadas em vagas de estágio e júnior
 
@@ -26,27 +26,27 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 
 | tecnologia | categoria | vagas | pct |
 |---|---|---|---|
-| SQL | banco de dados | 37 | 28.7 |
-| Inglês | idioma | 33 | 25.6 |
-| Python | linguagem | 31 | 24.0 |
-| Excel | dados | 23 | 17.8 |
-| Scrum/Agile | metodologia | 23 | 17.8 |
-| Power BI | dados | 18 | 14.0 |
-| Git | ferramentas | 16 | 12.4 |
-| JavaScript | linguagem | 16 | 12.4 |
-| APIs REST | arquitetura | 13 | 10.1 |
-| AWS | cloud | 13 | 10.1 |
-| RPA | plataforma | 11 | 8.5 |
-| Java | linguagem | 10 | 7.8 |
-| Azure | cloud | 9 | 7.0 |
-| HTML/CSS | web | 9 | 7.0 |
-| GCP | cloud | 8 | 6.2 |
+| SQL | banco de dados | 38 | 28.6 |
+| Inglês | idioma | 33 | 24.8 |
+| Python | linguagem | 32 | 24.1 |
+| Scrum/Agile | metodologia | 26 | 19.5 |
+| Excel | dados | 24 | 18.0 |
+| Power BI | dados | 18 | 13.5 |
+| Git | ferramentas | 16 | 12.0 |
+| JavaScript | linguagem | 16 | 12.0 |
+| APIs REST | arquitetura | 13 | 9.8 |
+| AWS | cloud | 13 | 9.8 |
+| RPA | plataforma | 11 | 8.3 |
+| Java | linguagem | 10 | 7.5 |
+| Azure | cloud | 9 | 6.8 |
+| HTML/CSS | web | 9 | 6.8 |
+| GCP | cloud | 8 | 6.0 |
 
 ## Empresas que mais anunciam
 
 | empresa | vagas |
 |---|---|
-| Quality Digital | 26 |
+| Quality Digital | 29 |
 | SiDi | 4 |
 | Wyntech | 4 |
 | AZZAS 2154 FASHION & LIFESTYLE | 2 |
@@ -64,3 +64,4 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 | 2026-W46 | 90 |
 | 2026-W47 | 16 |
 | 2026-W48 | 23 |
+| 2026-W49 | 4 |
