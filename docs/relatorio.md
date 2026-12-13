@@ -1,6 +1,6 @@
 # Relatório do Radar (todos os estados)
 
-Gerado em 2026-12-12T02:20:11Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-12T02:20:11Z.
+Gerado em 2026-12-13T01:02:16Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-13T01:02:16Z.
 
 - Vagas coletadas: **141** de **90** empresas
 - Vagas com descrição (base das análises de tecnologia): **141**
