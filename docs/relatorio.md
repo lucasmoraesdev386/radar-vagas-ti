@@ -1,24 +1,24 @@
 # Relatório do Radar (todos os estados)
 
-Gerado em 2026-12-14T00:43:07Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-14T00:43:07Z.
+Gerado em 2026-12-15T06:26:19Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-15T06:26:19Z.
 
-- Vagas coletadas: **141** de **90** empresas
-- Vagas com descrição (base das análises de tecnologia): **141**
+- Vagas coletadas: **144** de **91** empresas
+- Vagas com descrição (base das análises de tecnologia): **144**
 
 ## Vagas por nível
 
 | grupo | vagas | pct |
 |---|---|---|
-| junior | 85 | 60.3 |
-| estagio | 56 | 39.7 |
+| junior | 87 | 60.4 |
+| estagio | 57 | 39.6 |
 
 ## Vagas por modalidade
 
 | grupo | vagas | pct |
 |---|---|---|
-| presencial | 95 | 67.4 |
-| hibrido | 35 | 24.8 |
-| remoto | 11 | 7.8 |
+| presencial | 97 | 67.4 |
+| hibrido | 36 | 25.0 |
+| remoto | 11 | 7.6 |
 
 ## Tecnologias mais citadas em vagas de estágio e júnior
 
@@ -26,27 +26,27 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 
 | tecnologia | categoria | vagas | pct |
 |---|---|---|---|
-| SQL | banco de dados | 42 | 29.8 |
-| Inglês | idioma | 35 | 24.8 |
-| Python | linguagem | 33 | 23.4 |
-| Scrum/Agile | metodologia | 26 | 18.4 |
-| Excel | dados | 25 | 17.7 |
-| Git | ferramentas | 18 | 12.8 |
-| JavaScript | linguagem | 18 | 12.8 |
-| Power BI | dados | 18 | 12.8 |
-| APIs REST | arquitetura | 14 | 9.9 |
-| AWS | cloud | 13 | 9.2 |
-| HTML/CSS | web | 11 | 7.8 |
-| RPA | plataforma | 11 | 7.8 |
-| Java | linguagem | 10 | 7.1 |
-| Azure | cloud | 9 | 6.4 |
-| React | framework | 9 | 6.4 |
+| SQL | banco de dados | 42 | 29.2 |
+| Inglês | idioma | 36 | 25.0 |
+| Python | linguagem | 34 | 23.6 |
+| Scrum/Agile | metodologia | 27 | 18.8 |
+| Excel | dados | 25 | 17.4 |
+| Git | ferramentas | 18 | 12.5 |
+| JavaScript | linguagem | 18 | 12.5 |
+| Power BI | dados | 18 | 12.5 |
+| APIs REST | arquitetura | 14 | 9.7 |
+| AWS | cloud | 13 | 9.0 |
+| HTML/CSS | web | 11 | 7.6 |
+| Java | linguagem | 11 | 7.6 |
+| RPA | plataforma | 11 | 7.6 |
+| Azure | cloud | 9 | 6.3 |
+| C# | linguagem | 9 | 6.3 |
 
 ## Empresas que mais anunciam
 
 | empresa | vagas |
 |---|---|
-| Quality Digital | 30 |
+| Quality Digital | 32 |
 | SiDi | 4 |
 | Wyntech | 4 |
 | Inatel | 3 |
@@ -65,3 +65,4 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 | 2026-W47 | 16 |
 | 2026-W48 | 23 |
 | 2026-W49 | 12 |
+| 2026-W50 | 3 |
