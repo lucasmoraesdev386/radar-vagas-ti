@@ -1,24 +1,24 @@
 # Relatório do Radar (todos os estados)
 
-Gerado em 2026-12-18T15:41:07Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-18T15:41:07Z.
+Gerado em 2026-12-19T14:55:41Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-19T14:55:40Z.
 
-- Vagas coletadas: **158** de **97** empresas
-- Vagas com descrição (base das análises de tecnologia): **158**
+- Vagas coletadas: **162** de **99** empresas
+- Vagas com descrição (base das análises de tecnologia): **162**
 
 ## Vagas por nível
 
 | grupo | vagas | pct |
 |---|---|---|
-| junior | 95 | 60.1 |
-| estagio | 63 | 39.9 |
+| junior | 95 | 58.6 |
+| estagio | 67 | 41.4 |
 
 ## Vagas por modalidade
 
 | grupo | vagas | pct |
 |---|---|---|
-| presencial | 102 | 64.6 |
-| hibrido | 44 | 27.8 |
-| remoto | 12 | 7.6 |
+| presencial | 106 | 65.4 |
+| hibrido | 44 | 27.2 |
+| remoto | 12 | 7.4 |
 
 ## Tecnologias mais citadas em vagas de estágio e júnior
 
@@ -26,21 +26,21 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 
 | tecnologia | categoria | vagas | pct |
 |---|---|---|---|
-| SQL | banco de dados | 48 | 30.4 |
-| Python | linguagem | 38 | 24.1 |
-| Inglês | idioma | 37 | 23.4 |
-| Scrum/Agile | metodologia | 30 | 19.0 |
-| Excel | dados | 29 | 18.4 |
-| Git | ferramentas | 24 | 15.2 |
-| Power BI | dados | 23 | 14.6 |
-| JavaScript | linguagem | 21 | 13.3 |
-| APIs REST | arquitetura | 17 | 10.8 |
-| AWS | cloud | 15 | 9.5 |
-| HTML/CSS | web | 14 | 8.9 |
-| Java | linguagem | 12 | 7.6 |
-| RPA | plataforma | 12 | 7.6 |
-| Azure | cloud | 11 | 7.0 |
-| React | framework | 11 | 7.0 |
+| SQL | banco de dados | 48 | 29.6 |
+| Inglês | idioma | 39 | 24.1 |
+| Python | linguagem | 38 | 23.5 |
+| Scrum/Agile | metodologia | 30 | 18.5 |
+| Excel | dados | 29 | 17.9 |
+| Git | ferramentas | 24 | 14.8 |
+| Power BI | dados | 23 | 14.2 |
+| JavaScript | linguagem | 21 | 13.0 |
+| APIs REST | arquitetura | 17 | 10.5 |
+| AWS | cloud | 15 | 9.3 |
+| HTML/CSS | web | 14 | 8.6 |
+| Java | linguagem | 12 | 7.4 |
+| RPA | plataforma | 12 | 7.4 |
+| Azure | cloud | 11 | 6.8 |
+| React | framework | 11 | 6.8 |
 
 ## Empresas que mais anunciam
 
@@ -65,4 +65,4 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 | 2026-W47 | 16 |
 | 2026-W48 | 23 |
 | 2026-W49 | 12 |
-| 2026-W50 | 17 |
+| 2026-W50 | 21 |
