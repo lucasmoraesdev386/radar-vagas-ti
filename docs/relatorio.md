@@ -1,24 +1,24 @@
 # Relatório do Radar (todos os estados)
 
-Gerado em 2026-12-21T18:47:16Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-21T18:47:16Z.
+Gerado em 2026-12-22T16:35:29Z. Coletas de 2026-11-16T09:43:31Z até 2026-12-22T16:35:29Z.
 
-- Vagas coletadas: **165** de **99** empresas
-- Vagas com descrição (base das análises de tecnologia): **165**
+- Vagas coletadas: **168** de **101** empresas
+- Vagas com descrição (base das análises de tecnologia): **168**
 
 ## Vagas por nível
 
 | grupo | vagas | pct |
 |---|---|---|
-| junior | 98 | 59.4 |
-| estagio | 67 | 40.6 |
+| junior | 99 | 58.9 |
+| estagio | 69 | 41.1 |
 
 ## Vagas por modalidade
 
 | grupo | vagas | pct |
 |---|---|---|
-| presencial | 107 | 64.8 |
-| hibrido | 46 | 27.9 |
-| remoto | 12 | 7.3 |
+| presencial | 107 | 63.7 |
+| hibrido | 48 | 28.6 |
+| remoto | 13 | 7.7 |
 
 ## Tecnologias mais citadas em vagas de estágio e júnior
 
@@ -26,21 +26,21 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 
 | tecnologia | categoria | vagas | pct |
 |---|---|---|---|
-| SQL | banco de dados | 48 | 29.1 |
-| Inglês | idioma | 39 | 23.6 |
-| Python | linguagem | 38 | 23.0 |
-| Scrum/Agile | metodologia | 30 | 18.2 |
-| Excel | dados | 29 | 17.6 |
-| Git | ferramentas | 24 | 14.5 |
-| Power BI | dados | 23 | 13.9 |
-| JavaScript | linguagem | 21 | 12.7 |
-| APIs REST | arquitetura | 17 | 10.3 |
-| AWS | cloud | 15 | 9.1 |
-| HTML/CSS | web | 14 | 8.5 |
-| Java | linguagem | 12 | 7.3 |
-| RPA | plataforma | 12 | 7.3 |
-| Azure | cloud | 11 | 6.7 |
-| React | framework | 11 | 6.7 |
+| SQL | banco de dados | 50 | 29.8 |
+| Inglês | idioma | 40 | 23.8 |
+| Python | linguagem | 39 | 23.2 |
+| Scrum/Agile | metodologia | 30 | 17.9 |
+| Excel | dados | 29 | 17.3 |
+| Git | ferramentas | 25 | 14.9 |
+| Power BI | dados | 23 | 13.7 |
+| JavaScript | linguagem | 21 | 12.5 |
+| APIs REST | arquitetura | 17 | 10.1 |
+| AWS | cloud | 15 | 8.9 |
+| HTML/CSS | web | 14 | 8.3 |
+| Java | linguagem | 13 | 7.7 |
+| RPA | plataforma | 12 | 7.1 |
+| Azure | cloud | 11 | 6.5 |
+| React | framework | 11 | 6.5 |
 
 ## Empresas que mais anunciam
 
@@ -50,10 +50,10 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 | Inatel | 4 |
 | SiDi | 4 |
 | Wyntech | 4 |
+| AZZAS 2154 FASHION & LIFESTYLE | 3 |
 | Casa dos Ventos | 3 |
 | Oportunidades Petros | 3 |
 | Voke | 3 |
-| AZZAS 2154 FASHION & LIFESTYLE | 2 |
 | AlmapBBDO | 2 |
 | BAT Brasil | 2 |
 
@@ -66,4 +66,4 @@ _Mede menções no anúncio, não requisitos obrigatórios._
 | 2026-W48 | 23 |
 | 2026-W49 | 12 |
 | 2026-W50 | 21 |
-| 2026-W51 | 3 |
+| 2026-W51 | 6 |
