@@ -62,6 +62,11 @@ def test_extracao_variada():
     assert "Excel" not in nomes("pessoa excelente e comunicativa")
 
 
+def test_extracao_ferramentas_de_dados():
+    t = nomes("Experiência com BigQuery, Databricks, dbt e Looker Studio")
+    assert {"BigQuery", "Databricks", "dbt", "Looker"} <= t
+
+
 # ---------- coleta e banco ----------
 def test_normalizar_ignora_banco_de_talentos():
     assert coleta.normalizar(bruto(1, "Banco de Talentos", tipo="vacancy_type_talent_pool")) is None
